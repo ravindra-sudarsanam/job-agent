@@ -1,0 +1,13 @@
+# Never commit personal files to this repo
+*PRIVATE*
+*profile*.md
+!profile-template.md
+*resume*
+*Resume*
+*.pdf
+*.docx
+results/
+tracker*.csv
+!tracker-template.csv
+.env
+*.key
